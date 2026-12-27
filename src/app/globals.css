@@ -495,6 +495,32 @@ body {
   font-size: 2rem;
 }
 
+.print-order {
+  margin: 0 0 1.6rem;
+  padding: 1rem 1.1rem 0.4rem;
+  border: 1px solid #3d372c;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.print-order h2 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-cinzel), Cinzel, serif;
+  font-size: 1.25rem;
+  letter-spacing: 0.03em;
+}
+
+.print-order p,
+.print-order li {
+  color: #ddd4c4;
+  line-height: 1.5;
+}
+
+.print-order ul {
+  margin: 0.6rem 0 0.8rem;
+  padding-left: 1.15rem;
+  list-style: disc;
+}
+
 .print-sheet {
   margin-bottom: 1.5rem;
 }

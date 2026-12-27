@@ -19,6 +19,9 @@ export default function PrintPage() {
         </div>
         <div className="print-toolbar-actions">
           <PrintButton />
+          <a className="text-link" href="/cartas-imprenta-300ppp.zip" download>
+            Archivos para imprenta
+          </a>
           <a className="text-link" href="/pistas-dominancia-es.pdf" download>
             Descargar PDF
           </a>
@@ -27,6 +30,25 @@ export default function PrintPage() {
           </Link>
         </div>
       </header>
+
+      <section className="print-order no-print">
+        <h2>Pedido a una imprenta de cartas</h2>
+        <p>
+          El paquete trae cada cara a 300 ppp. El corte final es 63 × 88 mm. Cada PNG mide 815 ×
+          1110 px porque incluye 3 mm de sangrado por lado; ese margen lo corta la imprenta.
+        </p>
+        <ul>
+          <li>14 caras: las seis pistas, cada una con anverso y reverso, más reglas y créditos.</li>
+          <li>Pide tamaño póker, cartulina de 300 a 330 g y acabado mate o de lino.</li>
+          <li>Las pistas se imprimen a doble cara. Reglas y créditos no tienen reverso oficial.</li>
+          <li>Pide una prueba de una carta antes del juego completo.</li>
+        </ul>
+        <p>
+          <a className="text-link" href="/cartas-imprenta-300ppp.zip" download>
+            Descargar cartas-imprenta-300ppp.zip
+          </a>
+        </p>
+      </section>
 
       {tracks.map((track) => (
         <section key={track.id} className="print-sheet">

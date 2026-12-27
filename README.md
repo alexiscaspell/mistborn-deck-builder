@@ -9,6 +9,7 @@ Incluye las seis pistas —Introducción, Estándar A, Estándar B, Difícil A, 
 1. Abre la app y elige una pista para leer el anverso y el reverso.
 2. Descarga `public/pistas-dominancia-es.pdf` para imprimir las dos hojas completas.
 3. Imprime en A4, a tamaño real (100 %) y en color. Cada carta mide 63 × 88 mm.
+4. Para una imprenta de cartas, descarga `public/cartas-imprenta-300ppp.zip`. Cada cara va a 300 ppp, con 3 mm de sangrado, y el corte final sigue siendo 63 × 88 mm. Las pistas se imprimen a doble cara. Reglas y créditos no tienen reverso en la hoja original.
 
 La terminología sigue la edición española: avivar, refrescar, Aliado, Adversario, Financiación y Dominancia. Las fichas de boxings conservan ese nombre.
 
@@ -51,6 +52,14 @@ python3 scripts/translate_pdf.py
 ```
 
 Hace falta PyMuPDF y las fuentes Noto Serif.
+
+Para regenerar las caras de imprenta a partir del PDF ya traducido:
+
+```bash
+python3 scripts/export_print.py
+```
+
+Hace falta PyMuPDF y NumPy. El script escribe el zip y, en `public/imprenta/`, las caras sueltas. Esa carpeta no se versiona.
 
 ## Aviso
 

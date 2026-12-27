@@ -1,0 +1,390 @@
+{
+  "tracks": [
+    {
+      "id": "intro",
+      "name": "Introducción",
+      "original": "Intro",
+      "level": "Más fácil",
+      "summary": "Daño más contenido y un respiro al final de la pista.",
+      "front": [
+        {
+          "x": 1,
+          "text": "Sin efecto."
+        },
+        {
+          "text": "Cada jugador aviva un metal o recibe {3}."
+        },
+        {
+          "text": "Cada jugador recibe {3}."
+        },
+        {
+          "x": 2,
+          "text": "El jugador con más salud recibe {4}."
+        },
+        {
+          "text": "Cada jugador debe derrotar un Aliado de su elección."
+        },
+        {
+          "text": "El jugador con menos salud recibe {3}."
+        },
+        {
+          "text": "Cada jugador puede recibir {4}. Si lo hace, roba 2 cartas."
+        }
+      ],
+      "back": [
+        {
+          "x": 3,
+          "text": "Derrota el Aliado de mayor coste de cada jugador."
+        },
+        {
+          "text": "Cada jugador puede avivar cualquier número de metales y luego recibe {1} por cada metal que no esté avivado."
+        },
+        {
+          "text": "El jugador con más salud recibe {6}."
+        },
+        {
+          "x": 4,
+          "text": "Los jugadores reciben {daño} colectivo igual al número de jugadores multiplicado por 4."
+        },
+        {
+          "text": "Por cada Aliado que tenga, cada jugador debe derrotar ese Aliado o recibir {3}."
+        },
+        {
+          "text": "Cada jugador recibe {5} y luego gana una ficha de Atium."
+        },
+        {
+          "x": 5,
+          "text": "¡Las brumas se alzan! Cada jugador refresca todos sus metales."
+        },
+        {
+          "text": "Cada jugador recibe {7}. La Dominancia adicional inflige {10} a cada jugador."
+        }
+      ],
+      "faceTitle": "INTRO"
+    },
+    {
+      "id": "estandar-a",
+      "name": "Estándar A",
+      "original": "Standard A",
+      "level": "Estándar",
+      "summary": "Presiona el entrenamiento, los metales avivados y las cartas de Financiación.",
+      "front": [
+        {
+          "x": 1,
+          "text": "Sin efecto."
+        },
+        {
+          "text": "Cada jugador aviva un metal o recibe {3}."
+        },
+        {
+          "x": 2,
+          "text": "Cada jugador recibe {4}."
+        },
+        {
+          "text": "Cada jugador debe avivar un metal o derrotar un Aliado. Completa este efecto dos veces."
+        },
+        {
+          "text": "El jugador activo debe avivar un metal o robar otra carta del Lord Legislador."
+        },
+        {
+          "x": 3,
+          "text": "Cada jugador puede recibir {3}. Si lo hace, puede refrescar hasta 2 metales."
+        },
+        {
+          "text": "Cada jugador obtiene 2 cartas al azar del mazo del mercado, se queda con una y elimina la otra. Recibe {daño} igual al doble del coste de la carta que se quedó."
+        }
+      ],
+      "back": [
+        {
+          "x": 4,
+          "text": "Por cada Adversario delante de un jugador, ese jugador debe avivar un metal o derrotar un Aliado."
+        },
+        {
+          "text": "Cada jugador recibe {3} por cada uno de sus metales avivados."
+        },
+        {
+          "x": 5,
+          "text": "En orden de turno, cada jugador debe poner una carta de Financiación eliminada encima de su mazo o recibir {3}."
+        },
+        {
+          "text": "Cada jugador roba 2 cartas y luego descarta 2 cartas."
+        },
+        {
+          "x": 6,
+          "text": "El jugador activo debe avivar 2 metales o robar otra carta del Lord Legislador."
+        },
+        {
+          "text": "Cada jugador recibe {3} por cada uno de sus metales avivados."
+        },
+        {
+          "text": "¡Las brumas se alzan! Cada jugador refresca todos sus metales y puede eliminar una carta de su pila de descarte."
+        },
+        {
+          "text": "Cada jugador recibe {10}. La Dominancia adicional inflige {10} a cada jugador."
+        }
+      ],
+      "faceTitle": "STANDARD A"
+    },
+    {
+      "id": "estandar-b",
+      "name": "Estándar B",
+      "original": "Standard B",
+      "level": "Estándar",
+      "summary": "Castiga a quien deja Adversarios en mesa y puede devolverlos al juego.",
+      "front": [
+        {
+          "x": 1,
+          "text": "Sin efecto."
+        },
+        {
+          "text": "Cada jugador aviva un metal o recibe {3}."
+        },
+        {
+          "x": 2,
+          "text": "Cada jugador recibe {4}."
+        },
+        {
+          "text": "Cada jugador recibe {3} por cada Adversario que tenga delante."
+        },
+        {
+          "text": "Retira todos los cubos negros de los escudos de los Adversarios."
+        },
+        {
+          "x": 3,
+          "text": "Cada jugador puede recibir {3}. Si lo hace, gana 2 boxings."
+        },
+        {
+          "text": "Cada jugador derrota un Aliado por cada Adversario que tenga delante."
+        }
+      ],
+      "back": [
+        {
+          "x": 3,
+          "text": "Derrota el Aliado de mayor coste de cada jugador."
+        },
+        {
+          "text": "En orden de turno, cada jugador debe elegir un Adversario derrotado, si es posible, y ponerlo en juego delante de él."
+        },
+        {
+          "x": 4,
+          "text": "Cada jugador recibe {6}."
+        },
+        {
+          "text": "Cada jugador recibe {3} por cada Adversario que tenga delante."
+        },
+        {
+          "x": 5,
+          "text": "Cada jugador roba 2 cartas y luego descarta 2 cartas."
+        },
+        {
+          "x": 6,
+          "text": "Retira todos los cubos negros de los escudos de los Adversarios."
+        },
+        {
+          "text": "¡Las brumas se alzan! Cada jugador refresca todos sus metales y gana una ficha de Atium."
+        },
+        {
+          "text": "Cada jugador recibe {5}. La Dominancia adicional inflige {10} a cada jugador."
+        }
+      ],
+      "faceTitle": "STANDARD B"
+    },
+    {
+      "id": "dificil-a",
+      "name": "Difícil A",
+      "original": "Hard A",
+      "level": "Difícil",
+      "summary": "Sube la Dominancia hasta 8 y exige avivar metales o descartar cartas caras.",
+      "front": [
+        {
+          "x": 1,
+          "text": "Sin efecto."
+        },
+        {
+          "text": "Cada jugador aviva un metal o recibe {4}."
+        },
+        {
+          "x": 2,
+          "text": "Cada jugador recibe {5}."
+        },
+        {
+          "text": "Cada jugador debe avivar un metal o derrotar un Aliado. Completa este efecto dos veces."
+        },
+        {
+          "x": 3,
+          "text": "El jugador activo debe avivar 2 metales o robar otra carta del Lord Legislador."
+        },
+        {
+          "x": 4,
+          "text": "Cada jugador puede recibir {6}. Si lo hace, puede refrescar hasta 2 metales."
+        },
+        {
+          "text": "Cada jugador obtiene 2 cartas al azar del mazo del mercado y luego recibe {daño} igual al doble del coste de la carta más cara."
+        }
+      ],
+      "back": [
+        {
+          "x": 4,
+          "text": "Por cada Adversario que tenga un jugador, debe avivar un metal o derrotar un Aliado."
+        },
+        {
+          "x": 5,
+          "text": "Cada jugador recibe {3} por cada uno de sus metales avivados."
+        },
+        {
+          "text": "En orden de turno, cada jugador debe poner 2 cartas de Financiación eliminadas encima de su mazo, o recibir {6}."
+        },
+        {
+          "x": 6,
+          "text": "Cada jugador roba 1 carta y luego descarta 2 cartas."
+        },
+        {
+          "text": "Cada jugador debe avivar 2 metales o descartar la carta más cara de su mano."
+        },
+        {
+          "x": 7,
+          "text": "Cada jugador recibe {3} por cada uno de sus metales avivados."
+        },
+        {
+          "text": "¡Las brumas se alzan! Cada jugador refresca todos sus metales y puede eliminar cualquier número de cartas de su mano; luego roba hasta volver a tener 5 cartas."
+        },
+        {
+          "x": 8,
+          "text": "Cada jugador recibe {10}. La Dominancia adicional inflige {10} a cada jugador."
+        }
+      ],
+      "faceTitle": "HARD A"
+    },
+    {
+      "id": "dificil-b",
+      "name": "Difícil B",
+      "original": "Hard B",
+      "level": "Difícil",
+      "summary": "Los Adversarios vuelven, los escudos se reabren y el daño escala con lo que quede descubierto.",
+      "front": [
+        {
+          "x": 1,
+          "text": "Sin efecto."
+        },
+        {
+          "x": 2,
+          "text": "Cada jugador aviva un metal o recibe {4}."
+        },
+        {
+          "text": "Cada jugador recibe {5}."
+        },
+        {
+          "x": 3,
+          "text": "Cada jugador recibe {4} por cada Adversario que tenga delante."
+        },
+        {
+          "text": "Retira todos los cubos negros de los escudos de los Adversarios."
+        },
+        {
+          "x": 4,
+          "text": "Cada jugador puede recibir {6}. Si lo hace, gana 3 boxings."
+        },
+        {
+          "text": "Cada jugador recibe {3} y derrota un Aliado por cada Adversario que tenga delante."
+        }
+      ],
+      "back": [
+        {
+          "x": 4,
+          "text": "En orden de turno, cada jugador debe elegir un Adversario derrotado, si es posible, y ponerlo en juego delante de él."
+        },
+        {
+          "text": "Retira todos los cubos negros de los escudos de los Adversarios."
+        },
+        {
+          "x": 5,
+          "text": "Derrota el Aliado de mayor coste de cada jugador. Cada jugador recibe {6}."
+        },
+        {
+          "text": "Cada jugador recibe {4} por cada escudo descubierto de los Adversarios que tenga delante."
+        },
+        {
+          "x": 6,
+          "text": "Cada jugador roba 2 cartas y luego descarta 3 cartas."
+        },
+        {
+          "text": "En orden de turno, cada jugador debe elegir un Adversario derrotado, si es posible, y ponerlo en juego delante de él."
+        },
+        {
+          "x": 7,
+          "text": "¡Las brumas se alzan! Cada jugador refresca todos sus metales o derrota hasta 2 Adversarios que tenga delante."
+        },
+        {
+          "text": "Cada jugador recibe {10}. La Dominancia adicional inflige {10} a cada jugador."
+        }
+      ],
+      "faceTitle": "HARD B"
+    },
+    {
+      "id": "extremo",
+      "name": "Extremo",
+      "original": "Extreme",
+      "level": "Extremo",
+      "summary": "Empieza en X=2, no tiene fila de «sin efecto» y la Dominancia llega a 10.",
+      "front": [
+        {
+          "x": 2,
+          "text": "Cada jugador recibe {2}."
+        },
+        {
+          "x": 3,
+          "text": "Cada jugador recibe {3} y debe derrotar un Aliado de su elección."
+        },
+        {
+          "text": "Cada jugador recibe {3}."
+        },
+        {
+          "x": 4,
+          "text": "Cada jugador debe recibir {4} y derrotar un Aliado de su elección."
+        },
+        {
+          "text": "Cada jugador recibe {4}."
+        },
+        {
+          "x": 5,
+          "text": "Cada jugador recibe {5}."
+        },
+        {
+          "text": "Cada jugador debe recibir {5} y derrotar un Aliado de su elección."
+        }
+      ],
+      "back": [
+        {
+          "x": 6,
+          "text": "Cada jugador recibe {6}."
+        },
+        {
+          "text": "Cada jugador recibe {6}."
+        },
+        {
+          "x": 7,
+          "text": "Cada jugador debe recibir {7} y derrotar un Aliado de su elección."
+        },
+        {
+          "text": "Cada jugador recibe {7}."
+        },
+        {
+          "x": 8,
+          "text": "Cada jugador recibe {8}."
+        },
+        {
+          "text": "Cada jugador debe recibir {8} y derrotar un Aliado de su elección."
+        },
+        {
+          "x": 9,
+          "text": "¡Las brumas se alzan! Todos los jugadores derrotados pueden volver a la vida con 16 de salud."
+        },
+        {
+          "x": 10,
+          "text": "Cada jugador recibe {10}. La Dominancia adicional inflige {15} a cada jugador."
+        }
+      ],
+      "faceTitle": "EXTREME"
+    }
+  ]
+}

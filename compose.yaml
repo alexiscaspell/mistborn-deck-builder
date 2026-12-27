@@ -1,0 +1,9 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mistborn-deck-builder
+    ports:
+      - "3000:8080"
+    restart: unless-stopped
